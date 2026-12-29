@@ -95,7 +95,7 @@ function viewHistory(){
         + '<div class="paper-h"><div class="paper-t">'+esc(title)+'</div>'
         + '<span class="st '+(gone?'st-new':(doing?'st-doing':'st-done'))+'">'+(gone?'已删除':(doing?'进行中':'已完成'))+'</span></div>'
         + '<div class="paper-meta"><span class="tag">'+esc(subject)+'</span>'
-        + '<span>'+(n? n+' 题':'')+'</span>'+(total? '<span>满分 '+total+' 分</span>':'')+
+        + '<span>'+(n? n+' 题':'')+'</span>'+(total? '<span>满分 '+total+' 分</span>':'')
         + '<span>限时 '+dur+' 分钟</span></div>'
         + '<div class="paper-meta">'
         + (last && last.result ? '<span>最近成绩：<b style="color:#0f8a4d">'+resultShownScore(last.result)+'</b> / '+last.result.total+' 分</span>' : '')
